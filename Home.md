@@ -14,3 +14,4 @@ Welcome to the Wallrun Knowledge Base. This documentation covers all user-facing
 - [Update Check](Update-Check)
 - [Troubleshooting](Troubleshooting)
 
+

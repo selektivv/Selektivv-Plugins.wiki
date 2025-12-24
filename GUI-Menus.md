@@ -11,7 +11,7 @@ Wallrun includes inventory-based GUI menus to make configuration faster and more
 
 ## Admin Menu (`/wallrun gui admin`)
 - Open the global config editor.
-- Open the player selection menu (edit other players∆ overrides).
+- Open the player selection menu (edit other players overrides).
 - Reload config (if permitted).
 - Quick access to the setup wizard (if permitted).
 
@@ -29,4 +29,5 @@ Wallrun includes inventory-based GUI menus to make configuration faster and more
 ## Notes
 - GUI respects the same permissions as the commands.
 - Use `/wallrun config ...` commands if you prefer direct text input.
+
 

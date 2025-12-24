@@ -14,10 +14,11 @@ Per-sound settings:
 Sound names must match Bukkit `Sound` enum values.
 
 ## Particles
-- `particles.wallrun_jump.type` ù Particle enum value.
-- `particles.wallrun_jump.count` ù Number of particles.
-- `particles.wallrun_jump.offset_x/y/z` ù Spread offsets.
-- `particles.wallrun_jump.speed` ù Particle speed.
+- `particles.wallrun_jump.type`  Particle enum value.
+- `particles.wallrun_jump.count`  Number of particles.
+- `particles.wallrun_jump.offset_x/y/z`  Spread offsets.
+- `particles.wallrun_jump.speed`  Particle speed.
 
 Particle names must match Bukkit `Particle` enum values.
+
 
