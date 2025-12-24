@@ -1,3 +1,0 @@
-- [Plugins](Home)
-  - [Detrasher](Detrasher/Home)
-  - [Wallrun](Wallrun/Home)
