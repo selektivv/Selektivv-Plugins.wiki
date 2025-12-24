@@ -38,3 +38,4 @@ When using `config ... set`:
 - `/wallrun config global set wallrun.speed 0.45`
 - `/wallrun config self set wallrun.stamina_display bossbar`
 - `/wallrun config player set Steve wallrun.max_duration_ms 3500`
+

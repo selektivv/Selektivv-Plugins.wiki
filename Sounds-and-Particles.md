@@ -20,3 +20,4 @@ Sound names must match Bukkit `Sound` enum values.
 - `particles.wallrun_jump.speed` ù Particle speed.
 
 Particle names must match Bukkit `Particle` enum values.
+

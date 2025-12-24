@@ -13,3 +13,4 @@ Wallrun can check Modrinth for new versions.
 
 ## Notifications
 If enabled, ops receive a chat message with the latest version and a download URL.
+

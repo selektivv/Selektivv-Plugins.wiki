@@ -12,3 +12,4 @@ Key user-facing features:
 - Update checking via Modrinth (optional).
 
 This knowledge base is focused on how to use and configure these features.
+

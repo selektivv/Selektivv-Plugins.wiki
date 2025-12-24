@@ -28,3 +28,4 @@ Examples:
 `/wallrun setup` is intended for operators. It requires:
 - `wallrun.command`, and
 - Operator status or `wallrun.admin` or `wallrun.reload`.
+

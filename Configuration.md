@@ -61,3 +61,4 @@ Per-player overrides are stored in `players.yml`:
 - Overrides apply only to that player.
 - Reset per player via `/wallrun config self reset` or `/wallrun config player reset`.
 - If a per-player override matches the global value, the override is removed.
+

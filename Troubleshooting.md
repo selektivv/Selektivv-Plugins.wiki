@@ -25,3 +25,4 @@
 - Ensure `update_check.enabled` is true.
 - Check `update_check.project_id` and channel settings.
 - Only ops (or players with `wallrun.admin`) are notified.
+

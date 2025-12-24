@@ -30,3 +30,4 @@ Open it with:
 - Snappy ù Tighter, faster-feeling movement.
 
 You can apply a preset at any time and continue adjusting individual settings afterward.
+

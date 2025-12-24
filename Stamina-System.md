@@ -23,3 +23,4 @@ Stamina limits how long a player can wallrun continuously. When stamina is enabl
 Players can toggle their own stamina display without affecting others:
 - `/wallrun stamina on`
 - `/wallrun stamina off`
+

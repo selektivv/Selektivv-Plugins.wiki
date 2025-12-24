@@ -29,3 +29,4 @@ Wallrun includes inventory-based GUI menus to make configuration faster and more
 ## Notes
 - GUI respects the same permissions as the commands.
 - Use `/wallrun config ...` commands if you prefer direct text input.
+

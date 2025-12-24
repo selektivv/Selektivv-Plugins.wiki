@@ -13,3 +13,4 @@ Welcome to the Wallrun Knowledge Base. This documentation covers all user-facing
 - [Sounds and Particles](Sounds-and-Particles)
 - [Update Check](Update-Check)
 - [Troubleshooting](Troubleshooting)
+
