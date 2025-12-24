@@ -14,4 +14,4 @@ Welcome to the Wallrun Knowledge Base. This documentation covers all user-facing
 - [Update Check](Update-Check)
 - [Troubleshooting](Troubleshooting)
 
-Back to [All Plugins](../Home).
+Back to [Plugins](../Home).
