@@ -1,4 +1,4 @@
-- [Plugins](Plugins)
+- [Plugins](Home)
   - [Wallrun](Wallrun/Home)
     - [Overview](Wallrun/Overview)
     - [Commands](Wallrun/Commands)

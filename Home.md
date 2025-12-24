@@ -1,5 +1,5 @@
-# Selektivv Plugins - Wiki
+# Plugins
 
-Welcome to the Selektivv Plugins wiki.
-
-Start here: [Plugins](Plugins)
+Select a plugin:
+- [Wallrun](Wallrun/Home)
+- [Detrasher](Detrasher/Home)
