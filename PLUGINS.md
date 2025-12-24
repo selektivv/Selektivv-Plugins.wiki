@@ -1,1 +1,5 @@
-Welcome to the Selektivv-Plugins wiki!
+# PLUGINS
+
+Select a plugin:
+- [Detrasher](Detrasher)
+- [Wallrun](Wallrun)
